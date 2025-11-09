@@ -1,0 +1,9 @@
+Chase Bank
+Chase Sapphire Preferred Card
+Account ending in 1234
+Statement Period 10/01/2025 - 10/31/2025
+Payment Due Date: November 18, 2025
+New Balance $1,234.56
+
+Transactions:
+- 10/05 Grocery $45.67

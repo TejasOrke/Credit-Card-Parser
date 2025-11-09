@@ -1,0 +1,4 @@
+pdfminer.six==20250506
+pytest==7.4.0
+python-dateutil==2.8.2
+streamlit==1.26.0
